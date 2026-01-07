@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+background-image: url("../images/banner/banner1.png");
+height: 808px;
+background-repeat: no-repeat;
+background-size: cover;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+}
+
+header .section-container{
+width: 71%;
+max-width: 1141px;
+text-align: right;
+width: 525px;
+margin: 0 230px;
+}
+
+header .section-container h1{
+    font-size: 65px;
+    font-weight: bold;
+    color: #151414;
+}
+
+header .section-container p{
+    font-size: 16px;
+    line-height: 26px;
+    margin: 20px 0 32px 0;
+    color: #444343;
+}
+
+header .section-container button{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px 25px;
+    background-color: #F15B22;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+main .section-container{
+display: flex;
+width: 71%;
+max-width: 1141px;
+margin: 131px auto;
+justify-content: space-between;
+align-items: center;
+/* border: 1px solid navy; */
+gap: 87px;
+}
+
+main .section-container img{
+
+}
+
+main .section-container .contant h2{
+font-size: 40px;
+font-weight: bold;
+color: #151414;
+}
+
+main .section-container .contant p{
+    font-size: 16px;
+    line-height: 26px;
+    color: #444343;
+    margin-top: 24px;
+    margin-bottom: 18px;
+}
+
+main .section-container .contant ul{
+    line-height: 26px;
+    list-style: none;
+    color: #444343;
+    
+}
+
+main .section-container .contant ul i{
+    color: green;
+}
+
+.plan{
+width: 71%;
+max-width: 1141px;
+margin: 0 auto;
+}
+
+.plan h1{
+    margin-bottom: 55px;
+    color: #151414;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.plan .plan-container{
+    display: flex;
+    gap: 86px;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 135px;
+}
+
+.plan .plan-container .card img{
+
+}
+
+.plan .plan-container .card h2{
+    color: #151414;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 16px 0;
+}
+
+.plan .plan-container .card p{
+    color: #737272;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+
+#effect .effect-container{
+    width: 71%;
+    max-width: 1141px;
+    margin: 0 auto;
+    background-image: linear-gradient(to right, #F15B2299, #F15B2200), url('../images/watch.png');
+    height: 300px;
+        margin-bottom: 130px;
+        border-radius: 5px;
+}
+
+.effect-container .effect-contant{
+    padding: 60px;
+    width: 600px;
+
+}
+
+.effect-container .effect-contant h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    display: block;
+}
+
+.effect-container .effect-contant button{
+    background-color: white;
+    color: #F15B22;
+    padding: 21px 36px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
