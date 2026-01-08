@@ -150,13 +150,74 @@ margin: 0 auto;
     display: block;
 }
 
-.effect-container .effect-contant button{
+.btn{
     background-color: white;
     color: #F15B22;
     padding: 21px 36px;
     border: none;
     border-radius: 5px;
     font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+footer{
+    background-color: #151414;
+}
+
+footer .footer-container{
+    width: 71%;
+    max-width: 1141px;
+    margin: 0 auto;
+    padding: 130px 0;
+    display: flex;
+   gap: 330px;
+}
+
+.footer-container .footer-contant h1{
+   font-size: 45px;
+   font-weight: bold;
+   color: #F8F8F8;
+}
+
+.footer-container .footer-contant p{
+    font-size: 16px;
+    line-height: 26px;
+    color: white;
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+.footer-container .footer-contant a{
+    display: block;
+    margin-bottom: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-container .footer-contant .img{
+    margin-top: 32px;
+
+}
+
+.footer-contant .img img{
+    margin-right: 17px;
+}
+
+form h4{
+    font-size: 25px;
     font-weight: 400;
+    color: white;
+}
+
+form input[type="email"]{
+    padding: 20px;
+    margin-top: 31px;
+    margin-bottom: 16px;
+    font-size: 18px;
+    color: #F3F3F3;
+    border-radius: 5px;
+    background-color: black;
+    border: 1px solid white;
 }
 
